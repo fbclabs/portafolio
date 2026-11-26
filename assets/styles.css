@@ -46,6 +46,7 @@ h1 .o{color:var(--orange)}
 .sub p{margin:0;font-size:19px;line-height:1.5;max-width:42ch}
 .sub .meta{font-size:15px;color:var(--muted)}
 .sub .meta b{color:var(--asphalt);font-weight:600}
+.sub .meta .prog{display:block;margin-top:10px;padding-top:10px;border-top:1px solid var(--soft)}
 .actions{display:flex;gap:12px;margin-top:24px}
 .pic{position:relative;overflow:hidden;background:var(--asphalt);min-height:380px}
 .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 18%;filter:grayscale(1) contrast(1.06);display:block}
