@@ -93,7 +93,7 @@ PROYECTOS = [
 NAV = [("Inicio", "/"), ("Proyectos", "/proyectos"), ("Sobre mí", "/sobre-mi"), ("Contacto", "/contacto")]
 
 
-def page(titulo, activo, cuerpo, desc="Ingeniero en telecomunicaciones con más de 11 años de experiencia. Proyectos de IA construidos en CUBO AI 2026."):
+def page(titulo, activo, cuerpo, desc="Profesional en telecomunicaciones con más de 11 años de experiencia. Proyectos de IA construidos en CUBO AI 2026."):
     nav = "".join(
         f'<a href="{href}"{" aria-current=\"page\"" if nombre == activo else ""}>{nombre}</a>' for nombre, href in NAV)
     return f"""<!doctype html>
@@ -143,7 +143,7 @@ def inicio():
   <div class="name">
     <h1>Fernando<br>Chicas<span class="o" aria-hidden="true">.</span></h1>
     <div class="sub">
-      <p>Ingeniero en telecomunicaciones con más de 11 años en redes móviles, fibra óptica e infraestructura IP. Hoy también construyo agentes de IA que hacen el trabajo pesado.</p>
+      <p>Profesional en telecomunicaciones con más de 11 años en redes móviles, fibra óptica e infraestructura IP. Hoy también construyo agentes de IA que hacen el trabajo pesado.</p>
       <p class="meta"><b>Asesor de tecnología y redes</b><br>San Salvador, El Salvador</p>
     </div>
     <div class="actions"><a class="btn" href="/proyectos">Ver órdenes de trabajo</a><a class="btn ghost-dark" href="/contacto">Contactarme</a></div>
@@ -224,7 +224,7 @@ def sobre_mi():
   <div class="about-pic"><img src="/assets/img/fernando.webp" alt="Retrato de Fernando Chicas" loading="lazy"></div>
   <div>
     <h2>Sobre mí</h2>
-    <p class="lead">Soy ingeniero en telecomunicaciones con más de 11 años de experiencia y trabajo como asesor de tecnología y redes. Acompaño proyectos desde los requerimientos hasta la selección de la solución, y uso Python e IA para construir herramientas que resuelven problemas reales de la operación.</p>
+    <p class="lead">Soy profesional en telecomunicaciones con más de 11 años de experiencia y trabajo como asesor de tecnología y redes. Acompaño proyectos desde los requerimientos hasta la selección de la solución, y uso Python e IA para construir herramientas que resuelven problemas reales de la operación.</p>
     <ul class="facts">
       <li><b>Redes móviles.</b> Seis años liderando proyectos GSM, WCDMA y LTE a nivel nacional para los cuatro operadores móviles del país.</li>
       <li><b>Fibra e infraestructura.</b> Diseño y operación de redes GPON/FTTx, LAN/WAN y RF con equipos Huawei, Nokia, Cisco y MikroTik.</li>
