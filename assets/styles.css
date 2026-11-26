@@ -36,7 +36,7 @@ h2{font:900 84px/.88 Shoulders;text-transform:uppercase;margin:0}
 .btn.ghost-dark{background:transparent}
 
 /* Inicio: cabe en una pantalla de PC */
-.home{height:calc(100vh - 72px - 56px);min-height:620px;display:grid;grid-template-rows:1fr auto}
+.home{height:calc(100vh - 72px - 56px);min-height:660px;display:grid;grid-template-rows:1fr auto auto}
 .hero{border-bottom:var(--rule);min-height:0}
 .hero-in{display:grid;grid-template-columns:1fr 380px;height:100%}
 .name{padding:34px 44px 30px 0;border-right:var(--rule);min-width:0;display:flex;flex-direction:column;justify-content:center}
@@ -173,3 +173,14 @@ body:has(.contact) .fine{background:var(--asphalt);color:#9CA19C;border-top-colo
   .c-row strong{font-size:22px}
   .fine-in{flex-direction:column;gap:4px}
 }
+
+/* Franja CUBO AI */
+.cubo{background:var(--asphalt);color:var(--white);border-bottom:var(--rule)}
+.cubo-in{display:flex;justify-content:space-between;align-items:center;gap:30px;padding-top:14px;padding-bottom:14px}
+.cubo p{margin:0;font-size:17px;max-width:80ch}
+.cubo b{font:800 24px/1 Shoulders;text-transform:uppercase;color:var(--orange);margin-right:8px;letter-spacing:.01em}
+.cubo a{flex:0 0 auto;font-weight:600;font-size:15px;color:var(--white);text-decoration:none;border:2px solid var(--orange);padding:8px 16px}
+.cubo a:hover{background:var(--orange);color:var(--asphalt)}
+.sec-head .cubo-tag{display:inline-block;margin:14px 0 0;background:var(--asphalt);color:var(--white);font-weight:600;font-size:15px;padding:6px 12px;max-width:none;white-space:nowrap}
+.sec-head .cubo-tag b{color:var(--orange);font-weight:600}
+@media (max-width:700px){.cubo-in{flex-direction:column;align-items:flex-start;gap:12px}.sec-head .cubo-tag{white-space:normal}}

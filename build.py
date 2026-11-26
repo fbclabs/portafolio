@@ -144,11 +144,15 @@ def inicio():
     <h1>Fernando<br>Chicas<span class="o" aria-hidden="true">.</span></h1>
     <div class="sub">
       <p>Ingeniero en telecomunicaciones con más de 11 años en redes móviles, fibra óptica e infraestructura IP. Hoy también construyo agentes de IA que hacen el trabajo pesado.</p>
-      <p class="meta"><b>Asesor de tecnología y redes</b><br>San Salvador, El Salvador<span class="prog">Participante del programa de especialización en IA de CUBO AI, 2026</span></p>
+      <p class="meta"><b>Asesor de tecnología y redes</b><br>San Salvador, El Salvador</p>
     </div>
     <div class="actions"><a class="btn" href="/proyectos">Ver órdenes de trabajo</a><a class="btn ghost-dark" href="/contacto">Contactarme</a></div>
   </div>
   <div class="pic"><img src="/assets/img/fernando.webp" alt="Retrato de Fernando Chicas" width="900" height="1205" fetchpriority="high"><div class="tape" aria-hidden="true"></div></div>
+</div></section>
+<section class="cubo"><div class="wrap cubo-in">
+  <p><b>Hecho en CUBO AI.</b> Todos los proyectos de este portafolio los construí durante el programa de especialización en inteligencia artificial de CUBO AI, en 2026.</p>
+  <a href="/proyectos">Ver los 9 proyectos</a>
 </div></section>
 <section class="band"><div class="wrap band-in">
   <ul class="ticker" aria-label="En números">
@@ -177,7 +181,7 @@ def proyectos():
     </a>""" for p in PROYECTOS)
     cuerpo = f"""
 <section class="section"><div class="wrap">
-  <div class="sec-head"><h2>Órdenes de trabajo</h2><p>Nueve proyectos del programa CUBO AI, del más reciente al primero. Cada uno es un problema real, una demo funcionando y el código en GitHub. Abre una orden para ver el detalle.</p></div>
+  <div class="sec-head"><div><h2>Órdenes de trabajo</h2><p class="cubo-tag"><b>Hechos en CUBO AI</b>, programa de especialización en IA 2026</p></div><p>Nueve proyectos, del más reciente al primero. Cada uno es un problema real, una demo funcionando y el código en GitHub. Abre una orden para ver el detalle.</p></div>
   <div class="cards">{tarjetas}
   </div>
 </div></section>"""
