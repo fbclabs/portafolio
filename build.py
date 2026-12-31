@@ -105,16 +105,17 @@ def page(titulo, activo, cuerpo, desc="Profesional en telecomunicaciones con má
 <meta name="description" content="{escape(desc)}">
 <meta property="og:title" content="{escape(titulo)}">
 <meta property="og:description" content="{escape(desc)}">
-<meta property="og:image" content="/assets/img/og.jpg">
+<meta property="og:image" content="https://fernando-chicas-portafolio.vercel.app/assets/img/og.jpg">
 <meta property="og:type" content="website">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="/assets/fonts/big-shoulders-display-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/belleza-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/ysabeau-office-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/styles.css">
 </head>
 <body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
 <header class="top"><div class="wrap top-in">
-  <a class="mark" href="/" aria-label="Fernando Chicas, inicio">FERNANDO<span>EN CAMPO</span></a>
+  <a class="mark" href="/" aria-label="fbc-labs, inicio"><img src="/assets/img/fbc-labs.svg" alt="" width="575" height="107"></a>
   <nav aria-label="Secciones">{nav}<a class="ext" href="{GITHUB}" target="_blank" rel="noopener">GitHub</a></nav>
 </div></header>
 <main id="contenido">
@@ -224,13 +225,14 @@ def sobre_mi():
   <div class="about-pic"><img src="/assets/img/fernando.webp" alt="Retrato de Fernando Chicas" loading="lazy"></div>
   <div>
     <h2>Sobre mí</h2>
-    <p class="lead">Soy profesional en telecomunicaciones con más de 11 años de experiencia y trabajo como asesor de tecnología y redes. Acompaño proyectos desde los requerimientos hasta la selección de la solución, y uso Python e IA para construir herramientas que resuelven problemas reales de la operación.</p>
+    <p class="lead">Soy profesional en telecomunicaciones con más de 11 años de experiencia y asesor de tecnología y redes. Acompaño a las empresas en la planificación, selección e implementación de soluciones de conectividad e infraestructura, e integro inteligencia artificial para optimizar sus procesos.</p>
     <ul class="facts">
       <li><b>Redes móviles.</b> Seis años liderando proyectos GSM, WCDMA y LTE a nivel nacional para los cuatro operadores móviles del país.</li>
       <li><b>Fibra e infraestructura.</b> Diseño y operación de redes GPON/FTTx, LAN/WAN y RF con equipos Huawei, Nokia, Cisco y MikroTik.</li>
       <li><b>Liderazgo.</b> Coordino equipos multidisciplinarios y convierto el alcance técnico en planes de trabajo claros, con seguimiento desde el arranque hasta el cierre del proyecto.</li>
       <li><b>Gestión.</b> Propuestas técnicas, presupuestos y tableros ejecutivos para la alta dirección.</li>
       <li><b>IA aplicada.</b> Python, Git/GitHub, APIs de LLM, RAG y n8n para agentes que cotizan, diagnostican y automatizan.</li>
+      <li><b>Formación continua.</b> Insignias verificables en redes, seguridad, infraestructura en la nube e inteligencia artificial: <a href="https://www.credly.com/users/eliheser-fernando-beltraan-chicas" target="_blank" rel="noopener" aria-label="Insignias de Google Cloud en Credly">Google Cloud</a> · <a href="https://www.credly.com/users/fernando-chicas" target="_blank" rel="noopener" aria-label="Insignias de Cisco e IBM en Credly">Cisco e IBM</a></li>
     </ul>
   </div>
 </div></section>"""
