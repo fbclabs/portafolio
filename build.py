@@ -114,7 +114,7 @@ def page(titulo, activo, cuerpo, desc="Profesional en telecomunicaciones con má
 <body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
 <header class="top"><div class="wrap top-in">
-  <a class="mark" href="/" aria-label="fbc-labs, inicio"><img src="/assets/img/fbc-labs.svg" alt="" width="190" style="display:block"></a>
+  <a class="mark" href="/" aria-label="fbc-labs, inicio"><img src="/assets/img/fbc-labs.svg" alt="" width="352" height="80"></a>
   <nav aria-label="Secciones">{nav}<a class="ext" href="{GITHUB}" target="_blank" rel="noopener">GitHub</a></nav>
 </div></header>
 <main id="contenido">

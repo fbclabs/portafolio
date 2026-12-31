@@ -20,8 +20,7 @@ h2{font:900 84px/.88 Shoulders;text-transform:uppercase;margin:0}
 /* Cabecera y pie */
 .top{border-bottom:var(--rule);background:var(--concrete);position:sticky;top:0;z-index:5}
 .top-in{display:flex;justify-content:space-between;align-items:center;gap:20px;height:72px}
-.mark{font:900 26px Shoulders;letter-spacing:.01em;text-decoration:none}
-.mark span{background:var(--orange);color:var(--white);padding:0 6px;margin-left:4px}
+.mark img{display:block;width:176px;height:auto}
 .top nav{display:flex;align-items:center;gap:6px;font-weight:500;font-size:15px}
 .top nav a{text-decoration:none;padding:8px 14px;border:2px solid transparent}
 .top nav a:hover{border-color:var(--asphalt)}
@@ -150,6 +149,7 @@ body:has(.contact) .fine{background:var(--asphalt);color:#9CA19C;border-top-colo
   .wrap{padding:0 20px}
   .top{position:static}
   .top-in{height:auto;flex-wrap:wrap;padding:14px 0}
+  .mark img{width:150px}
   .top nav{flex-wrap:wrap;gap:4px;font-size:14px}
   .top nav a{padding:6px 10px}
   .top nav .ext{margin-left:0}
