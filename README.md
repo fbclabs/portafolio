@@ -4,3 +4,13 @@ Sitio estático (HTML + CSS) con los proyectos del programa CUBO AI 2026.
 
 - `build.py` genera todas las páginas a partir de los datos de los proyectos: `python build.py`
 - `vercel.json` activa URLs limpias (`/proyectos`, `/sobre-mi`, `/contacto`).
+
+## Marca
+
+La letra del logo fbc-labs y la yod se dibujan con código, sin archivos de fuente. Cómo están hechas, sus parámetros y las reglas de uso: [`marca/TIPOGRAFIA.md`](marca/TIPOGRAFIA.md).
+
+Para regenerar el logo, sus variantes y el favicon:
+
+```
+python marca/generar_logo.py
+```
