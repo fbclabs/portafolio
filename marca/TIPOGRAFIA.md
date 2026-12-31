@@ -1,58 +1,52 @@
 # Letra del logo fbc-labs
 
-Las letras del logo se dibujan con código en `marca/generar_logo.py`. No salen de un archivo de fuente. Este documento explica cómo están hechas y cómo cambiarlas.
-
-## Por qué esta letra
-
-La versión anterior era fina y de alto contraste. Junto a los títulos del sitio, que son condensados y muy gruesos, parecía de otra marca. La nueva toma las proporciones de Big Shoulders Display 900, la fuente de los títulos:
-
-| Medida | Big Shoulders 900 | Logo |
-|---|---|---|
-| Minúscula / ascendente | 1200 / 1600 = 0.75 | 60 / 80 = 0.75 |
-| Grosor vertical / ascendente | 300 / 1600 = 0.19 | 14.5 / 80 = 0.18 |
-| Ancho de la b / ascendente | 847 / 1600 = 0.53 | 41 / 80 = 0.51 |
-
-El dibujo es propio: la «a» es de un solo piso y las puntas son redondeadas, igual que las tarjetas y los botones del sitio.
+El logo usa una letra propia, «A. Contraste». Se dibuja con código en `marca/generar_logo.py` y no sale de un archivo de fuente. Este documento explica cómo está hecha y cómo cambiarla.
 
 ## Tres voces, un sistema
 
 | Uso | Letra |
 |---|---|
-| Logo | Letra propia, solo para «fbc-labs» |
-| Títulos y cifras | Big Shoulders Display 800 y 900 |
+| Logo | Contraste, letra propia, solo para «fbc-labs» |
+| Títulos y cifras | Belleza 400 |
 | Texto, menú y botones | IBM Plex Sans 400, 500 y 600 |
 
-No se agregan más fuentes. La letra del logo no se usa para escribir otros textos.
+Los títulos se adaptan al logo. Belleza comparte con Contraste las astas rectas, las curvas que se afinan y la ausencia de remates. Es libre (SIL Open Font License 1.1). Solo tiene un peso, así que la jerarquía se marca con el tamaño, nunca con negrita. Los títulos van en mayúscula y minúscula, como el logo, y no todo en mayúsculas.
 
 ## Cómo se construye una letra
 
-1. **Esqueleto.** Cada letra es una lista de puntos unidos por líneas horizontales y verticales que pasan por el centro del trazo. La línea base es `y = 0` y hacia arriba los valores son negativos.
-2. **Grosor.** La función `trazo()` separa los bordes del esqueleto: 14.5 en los tramos verticales (`TV`) y 12 en los horizontales (`TH`). El horizontal es menor porque a igual grosor se ve más pesado.
-3. **Esquinas.** Cada giro se convierte en una curva. El radio exterior es mayor que el interior, y así el trazo conserva el grosor al doblar.
-4. **Puntas.** Los extremos se redondean con `PUNTA`.
+1. **Astas** (f, b, l, a). Son verticales de grosor `T`. Las altas terminan en un corte inclinado, con la punta izquierda más alta, que repite el gesto de la yod.
+2. **Cuencos** (b, c, a). Son el espacio entre dos elipses con el mismo centro. La interior es más angosta, y por eso el trazo es grueso a los lados y fino arriba y abajo.
+3. **Trazos de grosor variable** (s, barra de la f, guion). Una línea central recibe un grosor distinto en cada punto. En la s es máximo en la diagonal del medio.
+4. **Espacios.** Dependen de la forma vecina: dos astas necesitan más aire que dos curvas. Los valores están en `SB`.
 
 | Letra | Construcción |
 |---|---|
-| f | Asta con gancho hacia la derecha y una barra a la altura de las minúsculas |
+| f | Asta, gancho con cuenco parcial y barra fina |
 | b | Asta alta y cuenco a la derecha |
 | c | Cuenco abierto a la derecha |
-| - | Barra de 20 unidades a media altura de las minúsculas |
+| - | Barra fina a media altura |
 | l | Asta alta |
-| a | Asta corta y cuenco a la izquierda |
-| s | Un solo trazo con seis giros |
+| a | Cuenco y asta corta a la derecha |
+| s | Línea central de cinco curvas con grosor variable |
 
 ## Parámetros
 
 | Nombre | Valor | Qué cambia |
 |---|---|---|
-| `X` | 60 | Altura de b, c, a, s |
-| `ASC` | 80 | Altura de f, b, l |
-| `TV` / `TH` | 14.5 / 12 | Peso de la letra |
-| `ANCHO` | 41 | Ancho de b, c, a |
-| `R` | 12 | Curva de los cuencos. Debe ser menor que `(ANCHO - TV) / 2`, o las curvas forman un pico |
-| `PUNTA` | 2.4 | Redondeo de los extremos |
-| `ESPACIO` | 5.5 | Aire entre letras |
-| `YOD_ESCALA` | 5.2 | Tamaño de la yod |
+| `x` | 60 | Altura de las minúsculas |
+| `asc` | 97 | Altura de f, b, l |
+| `T` / `t` | 12.6 / 3 | Trazo grueso / trazo fino. Su diferencia es el contraste |
+| `rx` | 23.5 | Ancho de los cuencos |
+| `flare` | 0 | Ensanche de las astas en los extremos |
+| `cut` | 7 | Inclinación del remate de las astas altas |
+| `open` | 46 | Apertura de la c, en grados |
+| `tip` | 1.7 | Grosor de las puntas finas |
+| `fr`, `fbar`, `fend` | 14.5, 9, 52 | Radio del gancho, largo de la barra y final del gancho de la f |
+| `sw`, `sg`, `sk` | 38, .23, 1.12 | Ancho de la s, extensión y peso de su diagonal |
+| `hy`, `hw` | 23, 3.6 | Largo y grosor del guion |
+| `sp` | 15 | Espacio entre letras |
+
+`CONTRASTE_PEQUENA` es la misma letra con los trazos finos casi al doble, para que no desaparezcan en tamaños pequeños.
 
 Después de cambiar un valor:
 
@@ -60,11 +54,9 @@ Después de cambiar un valor:
 python marca/generar_logo.py
 ```
 
-Para agregar una letra, añade su esqueleto en `letras()` y pásala en `palabra()`.
-
 ## La yod
 
-La forma naranja es la letra hebrea yod (י). Cuelga de la altura de los ascendentes y termina antes de la línea base.
+La forma naranja es la letra hebrea yod (י). Cuelga de la parte alta y termina antes de la línea base.
 
 - No girarla, reflejarla ni estirarla.
 - No alargarla hasta la línea base: se leería como otra letra, vav (ו).
@@ -74,7 +66,7 @@ La forma naranja es la letra hebrea yod (י). Cuelga de la altura de los ascende
 - El nombre va siempre en minúsculas y con guion.
 - Colores: asfalto `#1F2225` o blanco `#F6F6F3` para las letras, naranja `#FF5A1F` para la yod.
 - Espacio libre alrededor: el ancho de la yod.
-- Ancho mínimo del logo completo: 90 px. Por debajo, solo la yod.
+- De 160 px de ancho en adelante, `fbc-labs.svg`. Entre 90 y 160 px, `fbc-labs-pequeno.svg`. Por debajo de 90 px, solo la yod.
 
 ## Archivos que genera
 
@@ -83,4 +75,5 @@ La forma naranja es la letra hebrea yod (י). Cuelga de la altura de los ascende
 | `assets/img/fbc-labs.svg` | Fondo claro |
 | `assets/img/fbc-labs-sobre-oscuro.svg` | Fondo oscuro |
 | `assets/img/fbc-labs-negro.svg` | Una tinta |
+| `assets/img/fbc-labs-pequeno.svg` | Tamaños pequeños |
 | `assets/favicon.svg` | Pestaña del navegador, solo la yod |

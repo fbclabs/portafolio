@@ -108,13 +108,13 @@ def page(titulo, activo, cuerpo, desc="Profesional en telecomunicaciones con má
 <meta property="og:image" content="https://fernando-chicas-portafolio.vercel.app/assets/img/og.jpg">
 <meta property="og:type" content="website">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="/assets/fonts/big-shoulders-display-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/belleza-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/styles.css">
 </head>
 <body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
 <header class="top"><div class="wrap top-in">
-  <a class="mark" href="/" aria-label="fbc-labs, inicio"><img src="/assets/img/fbc-labs.svg" alt="" width="352" height="80"></a>
+  <a class="mark" href="/" aria-label="fbc-labs, inicio"><img src="/assets/img/fbc-labs.svg" alt="" width="575" height="107"></a>
   <nav aria-label="Secciones">{nav}<a class="ext" href="{GITHUB}" target="_blank" rel="noopener">GitHub</a></nav>
 </div></header>
 <main id="contenido">
