@@ -8,7 +8,7 @@ El logo usa una letra propia, «A. Contraste». Se dibuja con código en `marca/
 |---|---|
 | Logo | Contraste, letra propia, solo para «fbc-labs» |
 | Títulos y cifras | Belleza 400 |
-| Texto, menú y botones | IBM Plex Sans 400, 500 y 600 |
+| Subtítulos, texto, menú y botones | Ysabeau Office 500 y 700 |
 
 Los títulos se adaptan al logo. Belleza comparte con Contraste las astas rectas, las curvas que se afinan y la ausencia de remates. Es libre (SIL Open Font License 1.1). Solo tiene un peso, así que la jerarquía se marca con el tamaño, nunca con negrita. Los títulos van en mayúscula y minúscula, como el logo, y no todo en mayúsculas.
 
