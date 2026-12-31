@@ -105,7 +105,7 @@ def page(titulo, activo, cuerpo, desc="Profesional en telecomunicaciones con má
 <meta name="description" content="{escape(desc)}">
 <meta property="og:title" content="{escape(titulo)}">
 <meta property="og:description" content="{escape(desc)}">
-<meta property="og:image" content="/assets/img/og.jpg">
+<meta property="og:image" content="https://fernando-chicas-portafolio.vercel.app/assets/img/og.jpg">
 <meta property="og:type" content="website">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/fonts/big-shoulders-display-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
